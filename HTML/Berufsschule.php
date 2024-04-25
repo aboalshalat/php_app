@@ -17,9 +17,9 @@
             Berufsschule
         </div>
     </header>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Navigation.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
     <div class="page-content">
-        <form action="Taetigkeiten.html" class="form-container">
+        <form action="/HTML/Taetigkeiten.php" class="form-container">
             <div class="form-row">
                 <div class="form-input">
                     <label for="unterrichtsthemen">Unterrichtsthemen</label><br>

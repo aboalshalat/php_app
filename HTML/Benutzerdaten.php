@@ -15,9 +15,9 @@
     <header class="page-header">
         <div class="header-title">Personaldaten</div>
     </header>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Navigation.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
     <div class="page-content">
-        <form action="Abwiesenheit.html" class="form-container">
+        <form action="/HTML/Abwiesenheit.php" class="form-container">
             <div>
                 <div class="form-input">
                     <label for="name">Name</label><br>

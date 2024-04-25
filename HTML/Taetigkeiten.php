@@ -16,9 +16,9 @@
             Tätigkeiten
         </div>
     </header>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Navigation.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
     <div class="page-content">
-        <form class="form-container" action="/public/HTML/Berichtsheft.html">
+        <form class="form-container" action="/index.php">
             <div>
                 <div class="form-input">
                     <label for="bezeichnung">Bezeichnung</label><br>

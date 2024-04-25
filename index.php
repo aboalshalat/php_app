@@ -1,37 +1,38 @@
-<?php
-echo "Ausbildungsberechtigungsgenerator"
-?>
-
 <!DOCTYPE html>
 <html lang="de">
-
-<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ausbildungsberechtigungsgenerator</title>
+    <title>Login</title>
     <link rel="stylesheet" type="text/css" href="CSS/Styles_Desktop.css">
     <link rel="stylesheet" type="text/css" href="CSS/Styles_Mobile.css">
     <link rel="stylesheet" type="text/css" href="CSS/Styles_Tablet.css">
 </head>
-
-<body class="page-body">
+<body>
     <header class="page-header">
-        <h1>Ausbildungsberechtigungsgenerator</h1>
+        <h1>Ausbildungsberechtigungsgenerator Login</h1>
     </header>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Navigation.php'); ?>
+    <div class="page-container">
+        <?php
+            if (isset($_GET["error"])) {
+                echo "<p class='error-message'>Falscher Benutzername oder Passwort". $_GET['error'] ."</p>" ;
+            }   
+        ?>
+        <form action="login.php" method="post" class="form-container">
+            <div class="form-row">
+                <label for="username">Benutzername</label><br>
+                <input type="text" id="username" name="username" class="input-text" />
+            </div>
+            <div class="form-row">
+                <label for="password">Passwort</label><br>
+                <input type="password" id="password" name="password" class="input-text" />
+            </div>
+            <div class="form-row">
+                <button type="submit" class="form-submit">Anmelden</button>
+            </div>
+        </form> 
+    </div>
 
-    <main class="page-main">
-        <section class="page section">
-            <h2 class="section-title">Willkommen beim Ausbildungsberechtigungsgenerator!</h2>
-            <p>Hier können Sie Ihre Ausbildungsberechtigung erstellen.</p>
-        </section>
-        <section class="page-section">
-            <h2 class="section-title">Anleitung</h2>
-            <p>Füllen Sie das Formular auf der Startseite aus und wählen Sie die entsprechenden Optionen für Ihre
-                Ausbildung.</p>
-        </section>
-    </main>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Footer.php'); ?>
 </body>
 
 </html>
+

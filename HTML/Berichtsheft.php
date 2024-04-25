@@ -13,25 +13,25 @@
 </head>
 
 <body>
-<?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Navigation.php'); ?>
+<?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
 
     <header>
         <table border="1" class="Berichtsheft-header-table">
             <tr>
                 <td>Name:</td>
-                <td>Max</td>
+                <td><?= $firstname?></td>
                 <td>Vorname:</td>
-                <td>Mustermann</td>
+                <td><?= $lastname?></td>
                 <td>Ausbildungaabteilung:</td>
-                <td>IT-Abteilung</td>
+                <td><?= $trainingDepartment?></td>
             </tr>
             <tr>
                 <td>Nr. Ausbildungswoche</td>
-                <td>xx</td>
+                <td><?= $trainingWeek?></td>
                 <td>Von Jahr</td>
-                <td>20xx</td>
+                <td><?= $year?></td>
                 <td>Ausbildungsjahr</td>
-                <td>x</td>
+                <td><?= $trainingYear?></td>
             </tr>
         </table>
     </header>
@@ -42,16 +42,7 @@
         </tr>
         <tr>
             <td>
-                <pre>
-- Installation eines SQL Adaptive Server Enterprise 11.3 für Testzwecke
-- Kopieren der Installationsverzeichnisse
-- Installationsverzeichnisse entpacken
-- Update der Binaries sydload und sybinit installieren und konfigurieren
-- Installation eines Open Clients zu dem SQL Server
-- Rechte für die Directories devlib und lib vergeben
-- Erstellung der Dokumentation über die SQL Server-Installation
-- Schreiben des Ausbildungsnachweises dieser Woche
-            </pre>
+            <?= $opertionalAktivity?>
             </td>
         </tr>
         <tr>
@@ -59,11 +50,7 @@
         </tr>
         <tr>
             <td>
-                <pre>
-- Einrichtung einer USV, Datenschutz und Urheberrecht, Einführung in die betriebsintern
-  genutzte Datenbank
-- Subnetting, Web 2.0, Objektorientierte Programmierung im Betrieb
-            </pre>
+                <?= $instruction?>            
             </td>
         </tr>
         <tr>
@@ -71,16 +58,7 @@
         </tr>
         <tr>
             <td>
-                <pre>
-IT-Systeme: Hardwarekomponenten, elektrotechnische Grundkenntnisse, BIOS-Konfiguration
-Vernetzte Systeme: ISO/OSI Layer, IP-Adressierung, Subnetting, Verzeichnisdienste
-Programmierung und Anwendungsentwicklung: Objektorientierte Programmierung in Java: einfache Klassen, Testtreiber; Entwurfsmuster: Model-View-Controller, Immutable, Singleton
-Betriebswirtschaftliche Prozesse: Prozessorientierte Ablauforganisationen
-Sozialkunde: Ausbildung und Beruf, Rechte, Wirtschaft und Wirtschaftspolitik
-Englisch: Fachenglisch - mündliche und schriftliche Kommunikation
-Deutsch: Grundlagen der Präsentation, Arbeitstechniken, Rechtschreibung, Prüfungsvorbereitung
-Religion: Respektvoller Umgang mit meinen Mitmenschen 
-            </pre>
+                <?= $schoolSubject?>
             </td>
         </tr>
     </table>
@@ -90,9 +68,9 @@ Religion: Respektvoller Umgang mit meinen Mitmenschen
     </div>
     <table border="1">
         <tr>
-            <td>Datum:xx.xx.20xx</td>
-            <td>Datum:xx.xx.20xx</td>
-            <td>Datum:xx.xx.20xx</td>
+            <td>Datum:<?= $date?></td>
+            <td>Datum:<?= $date?></td>
+            <td>Datum:<?= $date?></td>
         </tr>
         <tr>
             <td></td>

@@ -16,9 +16,9 @@
             Abwesenheit
         </div>
     </header>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Navigation.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
     <div class="page-content">
-        <form action="Berufsschule.html" class="form-container">
+        <form action="/HTML/Berufsschule.php" class="form-container">
             <div class="form-row">
                 <div class="form-input">
                     <label for="bezeichnung">Bezeichnung</label><br>
