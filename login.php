@@ -7,7 +7,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $input_password = $_POST["password"];
 
     if($input_password == $password && $input_username == $username) {
-        header("Location: /HTML/index.php");
+        header("Location: /PHP/index.php");
         exit;
     } else {
         header("Location: index.php?error=Falscher Benutzername oder Passwort.");

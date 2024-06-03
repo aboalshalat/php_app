@@ -18,7 +18,7 @@ echo "Ausbildungsberechtigungsgenerator"
     <header class="page-header">
         <h1>Ausbildungsberechtigungsgenerator</h1>
     </header>
-    <?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Navigation.php'); ?>
 
     <main class="page-main">
         <section class="page section">
@@ -31,7 +31,7 @@ echo "Ausbildungsberechtigungsgenerator"
                 Ausbildung.</p>
         </section>
     </main>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Footer.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Footer.php'); ?>
 </body>
 
 </html>

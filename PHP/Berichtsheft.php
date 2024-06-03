@@ -13,9 +13,12 @@
 </head>
 
 <body>
-<?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
+<?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Navigation.php'); ?>
 
     <header>
+    <div class="header-title">
+            Berufsschule
+        </div>
         <table border="1" class="Berichtsheft-header-table">
             <tr>
                 <td>Name:</td>
@@ -83,7 +86,7 @@
             <td>Gesetzliche/-r Vertreter/-in</td>
         </tr>
     </table>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Footer.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Footer.php'); ?>
 </body>
 
 </html>

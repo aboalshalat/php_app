@@ -13,7 +13,7 @@
 </head>
 
 <body class="page-body">
-<?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
+<?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Navigation.php'); ?>
     <section class="page-section">
         <div class="page-content">
             <header class="page-header">
@@ -21,7 +21,7 @@
                     Personaldaten
                 </div>
             </header>
-            <form action="/HTML/Benutzerdaten.php" class="form-container">
+            <form action="/PHP/Benutzerdaten.php" class="form-container">
                 <div class="form-row">
                     <label for="name">Name</label><input type="text" id="name" class="form-input" />
                     <label for="vorname">Vorname</label><input type="text" id="vorname" class="form-input" />
@@ -159,7 +159,7 @@
                     Tätigkeiten
                 </div>
             </header>
-            <form class="form-container" action="/public/HTML/Berichtsheft.html">
+            <form class="form-container" action="/public/PHP/Berichtsheft.php">
                 <div class="form-row">
                     <label for="bezeichnung">Bezeichnung</label>
                     <input class="form-input" type="text" id="bezeichnung" />
@@ -194,7 +194,7 @@
             </p>
         </div>
     </section>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Footer.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Footer.php'); ?>
 </body>
 
 </HTML>

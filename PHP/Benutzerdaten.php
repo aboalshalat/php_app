@@ -15,9 +15,9 @@
     <header class="page-header">
         <div class="header-title">Personaldaten</div>
     </header>
-    <?php include_once('/home/amer/Webentwicklung/php_app/HTML/Navigation.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Navigation.php'); ?>
     <div class="page-content">
-        <form action="/HTML/Abwiesenheit.php" class="form-container">
+        <form action="/PHP/Abwiesenheit.php" class="form-container">
             <div>
                 <div class="form-input">
                     <label for="name">Name</label><br>
@@ -57,7 +57,7 @@
             </div>
         </form>
     </div>
-    <?php include_once('/home/amer/Webentwicklung/PHP_App/HTML/Footer.php'); ?>
+    <?php include_once('/home/amer/Webentwicklung/php_app/PHP/Structure/Footer.php'); ?>
 </body>
 
 </HTML>
